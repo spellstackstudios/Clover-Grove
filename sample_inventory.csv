@@ -1,0 +1,8 @@
+# Sample inventory input for Clover Grove UPC Generator
+# Columns can be flexible; required is at least "Name". Others map to Clover template fields.
+Name,Alternate Name,Description,Price,Price Type,Price Unit,Cost,SKU,Quantity,Hidden?,Default tax rates?,Non-revenue item?,Cash discount?,Printer Labels,Modifier Groups,Categories,Tax Rates,Variant Attribute,Variant Option
+Organic Coffee Beans,Org Coffee,Premium organic beans,12.99,Fixed,,8.50,COFFEE-001,100,No,Yes,No,Yes,,,"Beverages",,Size,12oz
+Almond Milk,Almond Milk,Unsweetened almond milk,3.49,Fixed,,1.80,MILK-ALM,50,No,Yes,No,Yes,,,"Dairy Alternatives",,
+Blueberry Muffin,,Fresh baked muffin,2.99,Fixed,,1.20,BAKE-MUF,30,No,Yes,No,Yes,,,"Bakery",,
+T-Shirt Large,,Cotton t-shirt,19.99,Fixed,,8.00,TS-L,25,No,Yes,No,Yes,,,"Apparel",,Size,Large
+T-Shirt Medium,,Cotton t-shirt,19.99,Fixed,,8.00,TS-M,30,No,Yes,No,Yes,,,"Apparel",,Size,Medium
