@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clover Grove — Main App Demo</title>
+<style>
+  :root { --bg:#0b1511; --ink:#e8efe9; --acc:#4fd8a4; --card:rgba(24,48,41,.55); --line:rgba(227,239,233,.14); }
+  * { box-sizing:border-box }
+  body { margin:0; font:16px/1.5 system-ui,sans-serif; background:radial-gradient(800px 500px at 90% -10%, rgba(45,90,68,.28), transparent 50%), var(--bg); color:var(--ink); }
+  .wrap { max-width:800px; margin:0 auto; padding:32px 16px; }
+  .glass { background:var(--card); backdrop-filter:blur(16px); border:1px solid var(--line); border-radius:16px; padding:24px; margin-bottom:16px; }
+  h1 { margin:0 0 8px; font-size:32px; }
+  a { color:var(--acc); }
+  .btn { display:inline-block; background:var(--acc); color:#0b1511; padding:10px 18px; border-radius:10px; text-decoration:none; font-weight:600; margin:4px; }
+  .sub { color:#8aa093; font-size:14px; }
+  code { background:rgba(0,0,0,.3); padding:2px 6px; border-radius:4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="glass">
+    <h1>🍀 Clover Grove</h1>
+    <p class="sub">Main App · Streamlit · UPC Generator · Clover Inventory Template</p>
+    <p>This is the primary Clover Grove application. It is a Streamlit Python app that generates unique UPC-A product codes and exports inventory in the official Clover Import/Export template format.</p>
+    <p><strong>Demo note:</strong> GitHub Pages is static hosting, so the Streamlit backend does not run here. The full app runs on Streamlit Community Cloud or locally.</p>
+    <a class="btn" href="https://github.com/spellstackstudios/Clover-Grove">View Source on GitHub</a>
+    <a class="btn" href="https://spellstackstudios.github.io/Clover-Grove-Lite/">Try Clover Grove Lite (static, fully working)</a>
+  </div>
+
+  <div class="glass">
+    <h2>Features</h2>
+    <ul>
+      <li>Bulk UPC-A generation with correct check digit</li>
+      <li>Exports official Clover Inventory template (Instructions & Glossary + Items + other sheets)</li>
+      <li>Inventory upload (CSV/Excel) → generate Product Codes → download ready-to-import file</li>
+      <li>Mobile-friendly Streamlit interface</li>
+      <li>Sample inventory included</li>
+    </ul>
+  </div>
+
+  <div class="glass">
+    <h2>Run Locally</h2>
+    <pre style="background:rgba(0,0,0,.3);padding:12px;border-radius:8px;overflow:auto"><code>git clone https://github.com/spellstackstudios/Clover-Grove.git
+cd Clover-Grove
+pip install -r requirements.txt
+streamlit run app.py</code></pre>
+  </div>
+
+  <div class="glass">
+    <h2>Files in this repo</h2>
+    <ul>
+      <li><code>app.py</code> — Streamlit web app</li>
+      <li><code>upc_generator.py</code> — Core UPC logic</li>
+      <li><code>sample_inventory.csv</code> — Example data</li>
+      <li><code>templates/</code> — Blank Clover template</li>
+      <li><code>requirements.txt</code></li>
+    </ul>
+    <p class="sub">For a fully working static version with live edits, Label Studio, and exports, use <a href="https://spellstackstudios.github.io/Clover-Grove-Lite/">Clover Grove Lite</a>.</p>
+  </div>
+</div>
+</body>
+</html>
